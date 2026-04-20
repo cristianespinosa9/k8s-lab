@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Secrets (nunca commitear)
+*.key
+*.pem
+secrets/
+kubeconfig*
