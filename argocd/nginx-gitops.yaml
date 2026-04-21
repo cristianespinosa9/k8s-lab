@@ -13,7 +13,7 @@ spec:
     path: apps/web
   destination:
     server: https://kubernetes.default.svc
-    namespace: default
+    namespace: lab
   syncPolicy:
     automated:
       prune: true
